@@ -91,6 +91,10 @@ def _dec(x):
 def _cents(x):
     return x.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
+def resource_path(relative_path: str) -> str:
+    base_path = getattr(sys, "_MEIPASS", os.path.abspath("."))
+    return os.path.join(base_path, relative_path)
+
 
 # ------------------------------------------------------------------- backend
 class InvoiceBackend:
@@ -106,6 +110,7 @@ class InvoiceBackend:
         self.settings = self._load_settings()
         self.trash_bin = []  # [{"desc", "qty", "rate"}]
         self.data = self.new_invoice_data()
+        self.icon_file = resource_path("icon.ico")
 
     # ---- settings -------------------------------------------------------
     def _load_settings(self):

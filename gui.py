@@ -7,7 +7,7 @@ import customtkinter as ctk
 from PIL import Image
 
 from dialogs import ClientsDialog, SettingsDialog, TrashDialog, open_calendar
-from invoice import CURRENCIES, TONES, InvoiceBackend, fmt_qty, money, to_float
+from invoice import CURRENCIES, TONES, InvoiceBackend, fmt_qty, money, resource_path, to_float
 from widgets import (BG, BORDER, HOVER, INPUT, LABEL, MUTED, PANEL, TEXT, PAPER_GRAY, PAPER_INK,
                      PAPER_MUTED, PAPER_RULE, DANGER, CollapsibleFrame, date_field, font,
                      labeled_entry, style_numeric_entry)
@@ -48,6 +48,11 @@ class InvoiceGeneratorApp(ctk.CTk):
         self.create_main_content()
         self.bind_shortcuts()
         self.refresh_preview()
+        
+        icon_file = resource_path("icon.ico")
+        if os.path.exists(icon_file):
+            self.iconbitmap(icon_file)
+            self.after(200, lambda p=icon_file: self.iconbitmap(p))
 
     # ------------------------------------------------------------ variables
     def init_variables(self):
