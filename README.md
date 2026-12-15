@@ -63,4 +63,4 @@ tkcalendar - Date Picker Widget
 ---
 
 📄 License & Terms
-Invoice Generator is distributed under custom terms allowing free personal use while restricting modification and redistribution. See the full [LICENSE](LICENSE.md) file for details.
+Invoice Generator is distributed under custom terms allowing free personal use while restricting modification and redistribution. See the full [LICENSE](License.md) file for details.
