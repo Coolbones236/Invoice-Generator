@@ -62,5 +62,16 @@ tkcalendar - Date Picker Widget
 
 ---
 
+### 🐼 About Obinyx Labs
+
+This project is developed and maintained by **[Obinyx Labs](https://obinyxlabs.com)** — an independent solo studio building purposeful automation tools, security utilities, and interactive software.
+
+*Engineered with a purpose.*
+
+* 🌐 **Website:** [obinyxlabs.com](https://obinyxlabs.com)
+* 📫 **Contact:** [contact@obinyxlabs.com](mailto:contact@obinyxlabs.com)
+
+---
+
 📄 License & Terms
 Invoice Generator is distributed under custom terms allowing free personal use while restricting modification and redistribution. See the full [LICENSE](License.md) file for details.
